@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "flfqbtB5afiV/SJeNjIQ3j0KKLxVnPjdyl9apbUjSVM=",
+  "Source": "Api",
+  "BasePath": "_content/Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Api\\wwwroot",
+      "Source": "Api",
+      "ContentRoot": "C:\\Users\\krystian\\Documents\\rental-platform\\Api\\wwwroot\\",
+      "BasePath": "_content/Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}
